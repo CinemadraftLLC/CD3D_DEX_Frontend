@@ -1,8 +1,10 @@
-import { Poppins } from 'next/font/google';
+import { Bebas_Neue, Caveat, Poppins } from 'next/font/google';
 import './globals.css';
 
 // Self-hosted at build time, so visitors never call Google for fonts.
 const poppins = Poppins({ subsets: ['latin', 'latin-ext'], weight: ['400', '600', '800'], style: ['normal', 'italic'], variable: '--font' });
+const marquee = Bebas_Neue({ subsets: ['latin'], weight: '400', variable: '--marquee' });
+const hand = Caveat({ subsets: ['latin'], weight: '600', variable: '--hand' });
 
 const title = 'CD3D | The token of CinemaDraft';
 const description = 'CD3D facts, the audit, and what CinemaDraft is building: Mandates Only, Greenlight, and daily fantasy for the movies.';
@@ -18,21 +20,23 @@ export const viewport = { themeColor: '#1D162D' };
 
 export default function Layout({ children }) {
   return (
-    <html lang="en" className={poppins.variable}>
+    <html lang="en" className={`${poppins.variable} ${marquee.variable} ${hand.variable}`}>
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <header className="top">
           <a href="/" className="brand"><img src="/logo.svg" alt="CD3D" height="32" /></a>
           <nav aria-label="Main">
+            <a href="/#watch">Watch</a>
             <a href="/#facts">Facts</a>
-            <a href="/#marketplace">Marketplace</a>
-            <a href="/#trust">Audit</a>
+            <a href="/#marketplace">Coming attractions</a>
+            <a href="/#trust">Q&amp;A</a>
             <a href="/#community">Community</a>
           </nav>
           <a className="btn" href="https://cinemadraft.co/">CinemaDraft</a>
         </header>
         <main id="main">{children}</main>
         <footer>
+          <p className="fin">Fin. (Until the sequel.)</p>
           <p>&copy; CinemaDraft, LLC. All rights reserved. <a href="/privacy">Privacy</a></p>
           <p>Nothing on this page is an offer to sell anything, or financial, legal, or tax advice.</p>
         </footer>

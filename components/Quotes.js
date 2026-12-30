@@ -22,7 +22,7 @@ export default function Quotes() {
     <section className="quotes" aria-label="Money talks: movie quotes"
       onMouseEnter={() => setHeld(true)} onMouseLeave={() => setHeld(false)}
       onFocus={() => setHeld(true)} onBlur={() => setHeld(false)}>
-      <p className="eyebrow">Money Talks</p>
+      <p className="eyebrow">Money talks, and it has great lines</p>
       <div aria-live={paused ? 'polite' : 'off'}>
       <figure key={i}>
         <blockquote>&ldquo;{c.q}&rdquo;</blockquote>

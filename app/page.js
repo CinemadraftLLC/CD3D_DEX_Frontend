@@ -1,14 +1,15 @@
 import Quotes from '../components/Quotes';
 import Copy from '../components/Copy';
+import Explainer from '../components/Explainer';
 import { supply } from '../components/supply';
 import { CONTRACT, LINKS, COMMUNITY, WHITEPAPERS } from '../components/site';
 
 export const revalidate = 3600;
 
 const MARKET = [
-  ['Mandates Only', 'Built for two-party crypto deals that settle in full or not at all.', 'In testing', 'red'],
-  ['Greenlight', 'A CD3D exchange in the making. All Systems GO.', 'In development', 'mint'],
-  ['CinemaDraft', 'Daily fantasy, but for the movies.', 'Coming soon', 'plain'],
+  ['Mandates Only', 'Two people swap crypto, and neither one has to go first. It settles all the way or not at all. Pay the fee in CD3D and it drops from 0.35% to 0.20% a side.', 'Coming soon', 'red'],
+  ['Greenlight', 'A CD3D exchange of our very own, currently in the edit bay. All Systems GO.', 'In development', 'mint'],
+  ['CinemaDraft', 'Daily fantasy, but for the movies. You pick the actors, the box office keeps score, and your group chat never recovers.', 'In the works', 'gold'],
 ];
 const n = new Intl.NumberFormat('en-US');
 const Out = ({ href, children, ...rest }) => <a href={href} target="_blank" rel="noopener noreferrer" {...rest}>{children}</a>;
@@ -18,63 +19,65 @@ export default async function Home() {
   return (
     <>
       <section className="hero">
-        <div>
-          <p className="eyebrow">CD3D on BNB Smart Chain</p>
-          <h1>Where <em className="mint">DeFi</em> and <em className="mint">Gaming</em> meet. Cue the sequel.</h1>
-          <p className="lede">The token of the CinemaDraft universe, back for a second act: clearer facts, new products, and the same love of movies.</p>
-          <p className="actions">
-            <a className="btn" href="#marketplace">See what&rsquo;s building</a>
-            <a className="btn ghost" href="#facts">Check the facts</a>
-          </p>
+        <div className="marquee">
+          <p className="eyebrow">CinemaDraft presents</p>
+          <h1>Where <em>DeFi</em> and <em>Gaming</em> meet, and somebody brought popcorn.</h1>
         </div>
-        <div className="poster">
-          <p className="eyebrow">Now showing</p>
-          <ol>
-            {MARKET.map(([name, , status]) => <li key={name}><a href="#marketplace">{name}</a><span>{status}</span></li>)}
-          </ol>
-        </div>
+        <p className="lede">CD3D is the token with a movie habit. It has been on BNB Chain since 2021, it has seen some things, and it is ready for its second act.</p>
+        <p className="actions">
+          <a className="btn" href="#watch">Roll the tape</a>
+          <a className="btn ghost" href="#facts">Read the fine print (it&rsquo;s fun, promise)</a>
+        </p>
+      </section>
+
+      <section id="watch" className="watch">
+        <h2>Two and a half minutes, zero homework</h2>
+        <p className="lede">CD3D, explained by someone with a far better accent than ours.</p>
+        <Explainer />
       </section>
 
       <Quotes />
 
       <section id="facts">
-        <h2>Just the facts</h2>
-        <p className="lede">Read from the live contract on December 30, 2026. No trailers, no spoilers, no spin.</p>
+        <h2>Just the facts, hold the butter</h2>
+        <p className="lede">Straight from the contract, checked December 30, 2026. Even the math gets a close-up.</p>
         <div className="cards four">
-          <article><strong>10%</strong><span>Fee on an ordinary transfer, or a transfer out of the ApeSwap pool</span></article>
-          <article><strong>25%</strong><span>Total fee on a sale into ApeSwap and certain other flagged exchange pools</span></article>
-          <article><strong>100M</strong><span>Total supply, including tokens at the burn address, with 9 decimals</span></article>
-          <article><strong>{n.format(burned)}</strong><span>CD3D sitting at the burn address as of {asOf}</span></article>
+          <article className="ticket"><strong>10%</strong><span>The cut when you send it, or buy it from the ApeSwap pool</span></article>
+          <article className="ticket"><strong>25%</strong><span>Total fee on a sale into ApeSwap and certain other exchange pools. Leaving early costs extra.</span></article>
+          <article className="ticket"><strong>100M</strong><span>Every CD3D ever made. No sequels, no reboots of the supply.</span></article>
+          <article className="ticket"><strong>{n.format(burned)}</strong><span>Already torched: CD3D at the burn address as of {asOf}</span></article>
         </div>
         <div className="split">
           <div>
-            <h3>Where each fee goes</h3>
+            <h3>Where the cut goes</h3>
             <table>
-              <thead><tr><th>Destination</th><th>10% transfer</th><th>25% sale</th></tr></thead>
+              <thead><tr><th>Starring</th><th>Share</th><th>10% move</th><th>25% sale</th></tr></thead>
               <tbody>
-                <tr><td>Reflection allocation</td><td>4.5%</td><td>11.25%</td></tr>
-                <tr><td>Burn address</td><td>4%</td><td>10%</td></tr>
-                <tr><td>Three fee-exempt wallets</td><td>1.5%</td><td>3.75%</td></tr>
+                <tr><td>Holders, by reflection</td><td>45%</td><td>4.5%</td><td>11.25%</td></tr>
+                <tr><td>The burn pile</td><td>40%</td><td>4%</td><td>10%</td></tr>
+                <tr><td>Community rewards</td><td>6%</td><td>0.6%</td><td>1.5%</td></tr>
+                <tr><td>The team (crew&rsquo;s gotta eat)</td><td>9%</td><td>0.9%</td><td>2.25%</td></tr>
               </tbody>
             </table>
-            <p className="note">Some addresses are excluded from reflection, and some are exempt from fees, so reflection balances can differ from the allocation. A transfer between ordinary wallets is capped at 150,000 CD3D.</p>
+            <p className="note">A few operational wallets sit outside fees or reflection, so what lands in your wallet can differ from the table. A transfer between ordinary wallets tops out at 150,000 CD3D.</p>
           </div>
           <div>
             <h3>The one true address</h3>
             <code>{CONTRACT}</code>
             <p className="actions"><Copy text={CONTRACT} /><Out className="btn ghost" href={LINKS.explorer}>View on BscScan</Out></p>
             <p className="note">CinemaDraft will never ask for your seed phrase or private key. Anyone who does is auditioning for the villain.</p>
+            <img className="lady" src="/leading-lady.jpg" alt="Illustration of a moviegoer at her desk with a coffee" width="1200" height="900" loading="lazy" />
           </div>
         </div>
       </section>
 
-      <section id="marketplace">
-        <h2>Marketplace</h2>
-        <p className="lede">Now showing, and coming soon.</p>
+      <section id="marketplace" className="lobby">
+        <h2>Coming attractions</h2>
+        <p className="lede">The Marketplace, or what we are building while you wait in line. Plans are subject to rewrites, as all good scripts are.</p>
         <div className="cards three">
           {MARKET.map(([name, text, status, tone]) => (
-            <article key={name} className="market">
-              <span className={`chip ${tone}`}>{status}</span>
+            <article key={name} className={`poster ${tone}`}>
+              <span className="chip">{status}</span>
               <h3>{name}</h3>
               <p>{text}</p>
               {name === 'CinemaDraft' && <Out href={LINKS.game}>Visit cinemadraft.co</Out>}
@@ -84,41 +87,46 @@ export default async function Home() {
       </section>
 
       <section id="trust">
-        <h2>Show your work</h2>
+        <h2>Audience Q&amp;A</h2>
+        <p className="lede">Raise your hand. We saved you the aisle seat.</p>
+        <details open><summary>What is CD3D?</summary><p>A BEP-20 token on BNB Smart Chain, created for the upcoming CinemaDraft daily fantasy movie game and a growing lineup of games and products. Think popcorn money with a career plan.</p></details>
+        <details><summary>Does holding it earn staking or referral rewards?</summary><p>Not yet, and we would rather tell you than let you find out. Today the holder perk is reflection: a share of every cut lands in holders&rsquo; wallets by itself. Community staking for holders who stick around 30 days or more, and a referral program for people who bring friends, are both in our whitepaper and still on our call sheet. We are excited about them. We are also not promising dates or numbers.</p></details>
+        <details><summary>Can the rules change?</summary><p>Yes. The contract has an owner who can, in rare cases, exempt operational wallets from fees, exclude certain operational wallets from reflection, list exchange addresses for the higher sale rate, and turn on a mode for certain rare administrative functions.</p></details>
+        <details><summary>Will the price go up?</summary><p>Our crystal ball is in the shop. Prices go up, down, and occasionally sideways for dramatic effect. We make movie games, not predictions.</p></details>
+
         <div className="split">
           <div>
             <h3>The 2021 audit</h3>
-            <p>Prepared by Kishan Patel, dated September 27, 2021. It covers two contracts as they stood then, including the token, reports no critical or medium findings, and lists low ones. It carries its own disclaimer, so read it rather than take our word. It names no deployed contract address and is not a review of the contract as it stands today.</p>
+            <p>Kishan Patel&rsquo;s review, dated September 27, 2021, covers two contracts as they stood then, including the token, and reports no critical or medium findings and a few low ones. It names no deployed address and does not review the contract as it stands today, so give it a read and judge for yourself.</p>
             <p><a className="btn" href="/docs/cd3d-audit-2021.pdf">Read the audit (PDF)</a></p>
           </div>
           <div>
             <h3>The 2021 whitepaper</h3>
-            <p>A period piece: historical, not current, and not to be relied on. For fees and features, use this page.</p>
+            <p>Our origin story. Great reading, dated numbers, and not a current offer or promise. For fees and features, trust this page and the contract.</p>
             <ul className="pills">{WHITEPAPERS.map(([lang, href]) => <li key={lang}><Out href={href}>{lang}</Out></li>)}</ul>
           </div>
         </div>
-        <h3>Short questions, straight answers</h3>
-        <details><summary>What is CD3D?</summary><p>A BEP-20 token on BNB Smart Chain, created for the CinemaDraft movie game.</p></details>
-        <details><summary>Does holding it earn staking or referral rewards?</summary><p>The CD3D token contract has no staking and no referral reward. Its only holder mechanism is the reflection share of the fee.</p></details>
-        <details><summary>Can the rules change?</summary><p>Yes. The contract has an active owner, who can exempt wallets from fees, exclude wallets from reflection, flag addresses for the higher sale rate, turn on a presale mode that suspends fees and the transfer cap, and transfer ownership.</p></details>
       </section>
 
       <section id="community" className="community">
-        <h2>Join the cast</h2>
-        <p className="lede">News about CinemaDraft, in your inbox. No sequels to your spam folder.</p>
-        <form action="https://cinemadraft.us14.list-manage.com/subscribe/post?u=fcd503faf1285a57eea370664&id=e3718094a2" method="post" target="_blank">
-          <label htmlFor="email">Email address</label>
-          <div className="signup">
-            <input id="email" type="email" name="EMAIL" required autoComplete="email" placeholder="you@example.com" />
-            <button className="btn" type="submit">Subscribe</button>
-          </div>
-          <input className="trap" type="text" name="b_fcd503faf1285a57eea370664_e3718094a2" tabIndex={-1} autoComplete="off" aria-hidden="true" />
-          <p className="note">Submitting sends your address to Mailchimp. See our <a href="/privacy">privacy notice</a>.</p>
-        </form>
-        <ul className="pills">
-          {COMMUNITY.map(([name, href]) => <li key={name}><Out href={href}>{name}</Out></li>)}
-          <li><Out href={LINKS.team}>The team</Out></li>
-        </ul>
+        <img src="/crew.png" alt="Illustration of friends celebrating with a clapperboard" width="474" height="444" loading="lazy" />
+        <div>
+          <h2>Join the cast</h2>
+          <p className="lede">No audition required. Get CinemaDraft news in your inbox, roughly as often as a good sequel comes along.</p>
+          <form action="https://cinemadraft.us14.list-manage.com/subscribe/post?u=fcd503faf1285a57eea370664&id=e3718094a2" method="post" target="_blank">
+            <label htmlFor="email">Email address</label>
+            <div className="signup">
+              <input id="email" type="email" name="EMAIL" required autoComplete="email" placeholder="you@example.com" />
+              <button className="btn" type="submit">Save my seat</button>
+            </div>
+            <input className="trap" type="text" name="b_fcd503faf1285a57eea370664_e3718094a2" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+            <p className="note">Submitting sends your address to Mailchimp. See our <a href="/privacy">privacy notice</a>.</p>
+          </form>
+          <ul className="pills">
+            {COMMUNITY.map(([name, href]) => <li key={name}><Out href={href}>{name}</Out></li>)}
+            <li><Out href={LINKS.team}>The team</Out></li>
+          </ul>
+        </div>
       </section>
     </>
   );
