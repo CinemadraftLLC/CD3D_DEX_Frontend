@@ -23,10 +23,12 @@ export default function Quotes() {
       onMouseEnter={() => setHeld(true)} onMouseLeave={() => setHeld(false)}
       onFocus={() => setHeld(true)} onBlur={() => setHeld(false)}>
       <p className="eyebrow">Money Talks</p>
-      <figure key={i} aria-live={paused ? 'polite' : 'off'}>
+      <div aria-live={paused ? 'polite' : 'off'}>
+      <figure key={i}>
         <blockquote>&ldquo;{c.q}&rdquo;</blockquote>
         <figcaption>{c.who}, <cite>{c.film}</cite> ({c.year})</figcaption>
       </figure>
+      </div>
       <div className="controls">
         <button onClick={() => step(-1)} aria-label="Previous quote">&#8249;</button>
         <button onClick={() => setPaused(!paused)}>{paused ? 'Play' : 'Pause'}</button>

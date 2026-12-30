@@ -1,7 +1,7 @@
 :root { --navy: #1D162D; --deep: #130E20; --card: #2A2140; --red: #FF0144; --red-deep: #CC0136; --wine: #800022; --mint: #75E4AA; --soft: #C9C2DC; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--navy); color: #fff; font: 400 16px/1.65 Poppins, system-ui, sans-serif; }
+body { margin: 0; background: var(--navy); color: #fff; font: 400 16px/1.65 var(--font), system-ui, sans-serif; }
 a { color: var(--mint); }
 img { max-width: 100%; }
 :focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
@@ -18,8 +18,9 @@ em { font-style: italic; } .mint { color: var(--mint); }
 .eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: 12px; color: var(--mint); margin: 0 0 12px; font-weight: 600; }
 .lede { color: var(--soft); font-size: 18px; max-width: 60ch; }
 .note { color: var(--soft); font-size: 13px; }
-.btn { display: inline-block; border: 2px solid var(--red-deep); background: var(--red-deep); color: #fff; border-radius: 999px; padding: 9px 22px; font: 600 14px Poppins, system-ui, sans-serif; text-decoration: none; cursor: pointer; }
-.btn:hover { background: var(--red); border-color: var(--red); }
+.btn { display: inline-block; border: 2px solid var(--red-deep); background: var(--red-deep); color: #fff; border-radius: 999px; padding: 9px 22px; font: 600 14px var(--font), system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+.btn:hover { background: var(--wine); border-color: var(--red); }
+.btn.ghost:hover { border-color: var(--mint); }
 .btn.ghost { background: transparent; border-color: var(--mint); color: var(--mint); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: center; background: radial-gradient(1000px 500px at 85% 0%, rgba(255,1,68,.28), transparent 70%); }
@@ -31,7 +32,7 @@ em { font-style: italic; } .mint { color: var(--mint); }
 .poster span { color: var(--soft); font-size: 13px; }
 .quotes { background: linear-gradient(135deg, var(--wine), var(--deep) 70%); text-align: center; }
 .quotes figure { margin: 0; min-height: 190px; display: flex; flex-direction: column; justify-content: center; animation: in .6s ease; }
-.quotes blockquote { margin: 0 auto 14px; max-width: 30ch; font: italic 600 clamp(22px, 3.2vw, 34px)/1.35 Poppins, system-ui, sans-serif; }
+.quotes blockquote { margin: 0 auto 14px; max-width: 30ch; font: italic 600 clamp(22px, 3.2vw, 34px)/1.35 var(--font), system-ui, sans-serif; }
 .quotes figcaption { color: var(--mint); font-size: 14px; }
 .controls button { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; min-width: 44px; height: 36px; margin: 0 4px; cursor: pointer; }
 @keyframes in { from { opacity: 0; transform: translateY(10px); } }

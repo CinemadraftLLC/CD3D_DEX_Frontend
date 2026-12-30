@@ -1,4 +1,8 @@
+import { Poppins } from 'next/font/google';
 import './globals.css';
+
+// Self-hosted at build time, so visitors never call Google for fonts.
+const poppins = Poppins({ subsets: ['latin', 'latin-ext'], weight: ['400', '600', '800'], style: ['normal', 'italic'], variable: '--font' });
 
 const title = 'CD3D | The token of CinemaDraft';
 const description = 'CD3D facts, the audit, and what CinemaDraft is building: Mandates Only, Greenlight, and daily fantasy for the movies.';
@@ -14,11 +18,7 @@ export const viewport = { themeColor: '#1D162D' };
 
 export default function Layout({ children }) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,800;1,600&display=swap" />
-      </head>
+    <html lang="en" className={poppins.variable}>
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <header className="top">
