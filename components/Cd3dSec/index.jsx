@@ -31,7 +31,7 @@ const Cd3dSec = () => {
             <ul>
               <li>BUSD-based: USD stablecoin on Binance Smart Chain</li>
               <li>whale-free: max transaction = 0.15% of token supply</li>
-              <li>HODL-friendly: 5% added fee to sell </li>
+              <li>HODL-friendly: selling on ApeSwap costs 25% in total (the 10% transaction fee plus 15%)</li>
               <li>
                 crazy deflationary: 10% transaction fee
                 <ul>

@@ -2,7 +2,6 @@ import React from "react";
 import PlayCircleOutlineIcon from "@mui/icons-material/PlayCircleOutline";
 import styles from "../../styles/mainBanner.module.css";
 import Typography from "@mui/material/Typography";
-import Button from "@mui/material/Button";
 import Link from "@mui/material/Link";
 import Grid from "@mui/material/Grid";
 import Container from "@mui/material/Container";
@@ -10,11 +9,6 @@ import ReactPlayer from "react-player";
 import Image from "next/image";
 
 const Banner = () => {
-  const handleOnClick = () => {
-    window.open(
-      "https://app.apeswap.finance/swap?inputCurrency=0xe9e7CEA3DedcA5984780Bafc599bD69ADd087D56&outputCurrency=0x9108c36DC1DCbf08187D4f4D4579D72e6A35d979"
-    );
-  };
   return (
     <div className={styles.mainBanner}>
       <Container fixed>
@@ -28,15 +22,6 @@ const Banner = () => {
               <Typography variant="subtitle1" gutterBottom component="p">
                 The official DeFi launchpad & token of the CinemaDraft game
               </Typography>
-              <Button
-                variant="contained"
-                className={styles.LikeWin}
-                onClick={handleOnClick}
-              >
-                <Typography variant="subtitle1" className={styles.winningBtn}>
-                  I Like Winning
-                </Typography>
-              </Button>
               <Link
                 href="https://tokpie.io/blog/cinemadraft/#How_to_buy_CD3D_with_Bank_Card_or_Apple_Pay"
                 target="_blank"
