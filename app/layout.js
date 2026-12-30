@@ -28,6 +28,7 @@ export default function Layout({ children }) {
           <nav aria-label="Main">
             <a href="/#watch">Watch</a>
             <a href="/#facts">Facts</a>
+            <a href="/#get">Get CD3D</a>
             <a href="/#marketplace">Coming attractions</a>
             <a href="/#trust">Q&amp;A</a>
             <a href="/#community">Community</a>
@@ -38,7 +39,7 @@ export default function Layout({ children }) {
         <footer>
           <p className="fin">Fin. (Until the sequel.)</p>
           <p>&copy; CinemaDraft, LLC. All rights reserved. <a href="/privacy">Privacy</a></p>
-          <p>Nothing on this page is an offer to sell anything, or financial, legal, or tax advice.</p>
+          <p>Nothing on this page is financial, legal, or tax advice, or a solicitation to invest. Trades happen on third-party exchanges we do not run.</p>
         </footer>
       </body>
     </html>

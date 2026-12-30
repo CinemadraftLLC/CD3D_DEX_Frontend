@@ -26,7 +26,8 @@ export default async function Home() {
         </div>
         <p className="lede">CD3D is the token with a movie habit. It has been on BNB Chain since 2021, it has seen some things, and it is ready for its second act.</p>
         <p className="actions">
-          <a className="btn" href="#watch">Roll the tape</a>
+          <a className="btn" href="#get">Get CD3D</a>
+          <a className="btn ghost" href="#watch">Roll the tape</a>
           <a className="btn ghost" href="#facts">Read the fine print (it&rsquo;s fun, promise)</a>
         </p>
       </section>
@@ -70,6 +71,19 @@ export default async function Home() {
             <img className="lady" src="/leading-lady.jpg" alt="Illustration of a moviegoer at her desk with a coffee" width="1200" height="900" loading="lazy" />
           </div>
         </div>
+      </section>
+
+      <section id="get">
+        <h2>Get your ticket</h2>
+        <p className="lede">Four steps, about as hard as picking seats online.</p>
+        <ol className="steps cards four">
+          <li><strong>Grab a wallet</strong><span>MetaMask or Trust Wallet will do. Switch it to BNB Smart Chain.</span></li>
+          <li><strong>Load some BNB</strong><span>Buy it on an exchange and send it to your wallet. Leave a little over for network fees.</span></li>
+          <li><strong>Hit the box office</strong><span>Open the swap below, connect your wallet, and check the token address against ours.</span></li>
+          <li><strong>Set slippage to 13%</strong><span>The token takes its 10% cut on the way in, so a tighter setting makes the swap fail.</span></li>
+        </ol>
+        <p className="actions"><Out className="btn" href={LINKS.swap}>Swap BNB for CD3D on KyberSwap</Out></p>
+        <p className="note">The pool is indie-cinema small, so a big order moves the price. Start small and read the price impact before you confirm. Selling costs 25% in total. KyberSwap is run by someone else, so its terms apply, and only spend what you can afford to lose.</p>
       </section>
 
       <section id="marketplace" className="lobby">

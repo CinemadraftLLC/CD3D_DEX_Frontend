@@ -61,6 +61,11 @@ article span { font-size: 14px; color: var(--soft); }
 .ticket::before { left: -13px; } .ticket::after { right: -13px; }
 .ticket strong { font: 400 52px/1 var(--marquee), Impact, sans-serif; margin-bottom: 8px; }
 .ticket:hover { transform: rotate(-2deg) scale(1.03); }
+.steps { list-style: none; padding: 0; counter-reset: step; }
+.steps li { counter-increment: step; background: var(--card); border-radius: 18px; padding: 22px; border-top: 6px solid var(--gold); }
+.steps li::before { content: counter(step); display: block; font: 400 48px/1 var(--marquee), Impact, sans-serif; color: var(--gold); }
+.steps strong { display: block; margin: 8px 0 4px; }
+.steps span { color: var(--soft); font-size: 14px; }
 .lobby { background: var(--deep); }
 .poster { --tone: var(--red); border: 0; border-top: 10px solid var(--tone); box-shadow: 0 18px 40px rgba(0,0,0,.45); transform: rotate(-1.5deg); transition: transform .25s; }
 .poster:nth-child(2) { transform: rotate(1.2deg); } .poster:nth-child(3) { transform: rotate(-.6deg); }

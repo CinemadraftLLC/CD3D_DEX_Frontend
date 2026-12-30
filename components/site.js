@@ -2,6 +2,8 @@ export const CONTRACT = '0x9108c36DC1DCbf08187D4f4D4579D72e6A35d979';
 export const LINKS = {
   game: 'https://cinemadraft.co/',
   team: 'https://www.cinemadraft.co/team/',
+  // CD3D trades in the ApeSwap CD3D/BNB pool; KyberSwap routes to it and knows about the 10% cut.
+  swap: `https://kyberswap.com/swap/bnb/bnb-to-${CONTRACT}`,
   explorer: `https://bscscan.com/address/${CONTRACT}`,
 };
 export const COMMUNITY = [
