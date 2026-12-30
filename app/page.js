@@ -9,8 +9,9 @@ export const revalidate = 3600;
 const MARKET = [
   ['Mandates Only', 'Two people swap crypto, and neither one has to go first. It settles all the way or not at all. Pay the fee in CD3D and it drops from 0.35% to 0.20% a side.', 'Coming soon', 'red'],
   ['Greenlight', 'A CD3D exchange of our very own, currently in the edit bay. All Systems GO.', 'In development', 'mint'],
-  ['CinemaDraft', 'Daily fantasy, but for the movies. You pick the actors, the box office keeps score, and your group chat never recovers.', 'In the works', 'gold'],
+  ['CinemaDraft', 'Daily fantasy, but for the movies. You pick the actors, the box office keeps score, and your group chat never recovers.', 'In the works', 'gold', LINKS.game, 'Visit cinemadraft.co'],
 ];
+// To link a box, add its address and link text after the color.
 const n = new Intl.NumberFormat('en-US');
 const Out = ({ href, children, ...rest }) => <a href={href} target="_blank" rel="noopener noreferrer" {...rest}>{children}</a>;
 
@@ -21,7 +22,7 @@ export default async function Home() {
       <section className="hero">
         <div className="marquee">
           <p className="eyebrow">CinemaDraft presents</p>
-          <h1>Where <em>DeFi</em> and <em>Gaming</em> meet, and somebody brought popcorn.</h1>
+          <h1>Where <em>DeFi</em> and <em>Gaming</em> meet&mdash;lights, camera, token.</h1>
         </div>
         <p className="lede">CD3D is the token with a movie habit. It has been on BNB Chain since 2021, it has seen some things, and it is ready for its second act.</p>
         <p className="actions">
@@ -75,12 +76,12 @@ export default async function Home() {
         <h2>Coming attractions</h2>
         <p className="lede">The Marketplace, or what we are building while you wait in line. Plans are subject to rewrites, as all good scripts are.</p>
         <div className="cards three">
-          {MARKET.map(([name, text, status, tone]) => (
+          {MARKET.map(([name, text, status, tone, href, label]) => (
             <article key={name} className={`poster ${tone}`}>
               <span className="chip">{status}</span>
               <h3>{name}</h3>
               <p>{text}</p>
-              {name === 'CinemaDraft' && <Out href={LINKS.game}>Visit cinemadraft.co</Out>}
+              {href && <Out className="cover" href={href}>{label}</Out>}
             </article>
           ))}
         </div>
@@ -90,9 +91,9 @@ export default async function Home() {
         <h2>Audience Q&amp;A</h2>
         <p className="lede">Raise your hand. We saved you the aisle seat.</p>
         <details open><summary>What is CD3D?</summary><p>A BEP-20 token on BNB Smart Chain, created for the upcoming CinemaDraft daily fantasy movie game and a growing lineup of games and products. Think popcorn money with a career plan.</p></details>
-        <details><summary>Does holding it earn staking or referral rewards?</summary><p>Not yet, and we would rather tell you than let you find out. Today the holder perk is reflection: a share of every cut lands in holders&rsquo; wallets by itself. Community staking for holders who stick around 30 days or more, and a referral program for people who bring friends, are both in our whitepaper and still on our call sheet. We are excited about them. We are also not promising dates or numbers.</p></details>
-        <details><summary>Can the rules change?</summary><p>Yes. The contract has an owner who can, in rare cases, exempt operational wallets from fees, exclude certain operational wallets from reflection, list exchange addresses for the higher sale rate, and turn on a mode for certain rare administrative functions.</p></details>
-        <details><summary>Will the price go up?</summary><p>Our crystal ball is in the shop. Prices go up, down, and occasionally sideways for dramatic effect. We make movie games, not predictions.</p></details>
+        <details><summary>Does holding it earn staking or referral rewards?</summary><p>Not yet, and we would rather tell you than let you find out. Today the holder perk is reflection: a share of every cut lands in holders&rsquo; wallets by itself. Community staking for holders who stick around 30 days or more, and a referral program for people who bring friends, are both in our whitepaper and still on our call sheet. We are excited about them. We are also not promising premiere dates or box office numbers.</p></details>
+        <details><summary>Can the rules change?</summary><p>A little. The contract has an owner who can, in rare cases, exempt operational wallets from fees, exclude certain operational wallets from reflection, list exchange addresses for the higher sale rate, and turn on a mode for certain rare administrative functions.</p></details>
+        <details><summary>Will the price go up?</summary><p>Our crystal ball is in the shop. Prices go up, down, and occasionally sideways for dramatic effect. We make movie games, not predictions. Our ability is in our utility.</p></details>
 
         <div className="split">
           <div>

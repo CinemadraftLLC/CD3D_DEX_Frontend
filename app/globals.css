@@ -65,6 +65,8 @@ article span { font-size: 14px; color: var(--soft); }
 .poster { --tone: var(--red); border: 0; border-top: 10px solid var(--tone); box-shadow: 0 18px 40px rgba(0,0,0,.45); transform: rotate(-1.5deg); transition: transform .25s; }
 .poster:nth-child(2) { transform: rotate(1.2deg); } .poster:nth-child(3) { transform: rotate(-.6deg); }
 .poster:hover { transform: rotate(0) translateY(-8px); }
+.poster { position: relative; }
+.cover::after { content: ''; position: absolute; inset: 0; }
 .poster.mint { --tone: var(--mint); } .poster.gold { --tone: var(--gold); }
 .poster h3 { font: 400 40px/1 var(--marquee), Impact, sans-serif; margin: 18px 0 8px; }
 .chip { display: inline-block; font: 600 22px/1.1 var(--hand), cursive; color: var(--tone); border: 2px solid var(--tone); border-radius: 8px; padding: 2px 12px; transform: rotate(-4deg); }
