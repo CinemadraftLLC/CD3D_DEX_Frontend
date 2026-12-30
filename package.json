@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --port 3001",
-    "build": "next build",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider next build",
     "start": "next start",
     "lint": "next lint",
     "export": "next export"
@@ -50,7 +50,7 @@
     "axios": "^0.22.0",
     "bignumber": "^1.1.0",
     "bignumber.js": "^9.0.2",
-    "cd3d-dex-libs-sdk": "^2.0.1",
+    "cd3d-dex-libs-sdk": "file:./vendor/cd3d-dex-libs-sdk",
     "chalk": "^4.1.2",
     "date-fns": "^2.28.0",
     "devextreme": "^21.1.5",
@@ -89,5 +89,8 @@
     "eslint": "7.32.0",
     "eslint-config-next": "11.1.2",
     "lodash.flatmap": "^4.5.0"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
