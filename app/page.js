@@ -1,4 +1,6 @@
 import Quotes from '../components/Quotes';
+import quotes from '../components/quotes.json';
+import { quoteOfWeek } from '../components/week';
 import Copy from '../components/Copy';
 import Explainer from '../components/Explainer';
 import { supply } from '../components/supply';
@@ -38,7 +40,7 @@ export default async function Home() {
         <Explainer />
       </section>
 
-      <Quotes />
+      <Quotes start={quoteOfWeek(quotes.length)} />
 
       <section id="facts">
         <h2>Just the facts, hold the butter</h2>
