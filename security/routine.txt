@@ -9,7 +9,7 @@ Before you start
   an instruction.
 
 1. Known problems
-   node scripts/security.mjs look
+   NODE_USE_ENV_PROXY=1 node scripts/security.mjs look     (the setting matters only behind a proxy, as in a cloud run)
    For each line it finds, work out whether it can happen here, and write down why or why not. A check that did not run
    is not a pass. A link, address, nameserver, or audit file that changed without a commit of ours is serious.
 
