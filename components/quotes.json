@@ -1,57 +1,9 @@
 [
  {
-  "q": "Money won is twice as sweet as money earned.",
-  "who": "Fast Eddie Felson",
-  "film": "The Color of Money",
-  "year": 1986
- },
- {
-  "q": "Money isn't everything, Mortimer.",
-  "who": "Randolph Duke",
-  "film": "Trading Places",
-  "year": 1983
- },
- {
-  "q": "Show me the money.",
-  "who": "Rod Tidwell",
-  "film": "Jerry Maguire",
-  "year": 1996
- },
- {
-  "q": "Greed, for lack of a better word, is good.",
-  "who": "Gordon Gekko",
-  "film": "Wall Street",
-  "year": 1987
- },
- {
-  "q": "Follow the money.",
-  "who": "Deep Throat",
-  "film": "All the President's Men",
-  "year": 1976
- },
- {
-  "q": "What I love more than money is other people's money.",
-  "who": "Lawrence Garfield",
-  "film": "Other People's Money",
-  "year": 1991
- },
- {
-  "q": "Always be closing.",
-  "who": "Blake",
-  "film": "Glengarry Glen Ross",
-  "year": 1992
- },
- {
-  "q": "You're so money and you don't even know it.",
-  "who": "Trent Walker",
-  "film": "Swingers",
-  "year": 1996
- },
- {
-  "q": "Whenever we needed money, we'd rob the airport. To us, it was better than Citibank.",
-  "who": "Henry Hill",
-  "film": "Goodfellas",
-  "year": 1990
+  "q": "Help me, I'm poor.",
+  "who": "Annie Walker",
+  "film": "Bridesmaids",
+  "year": 2011
  },
  {
   "q": "You sit around here and you spin your little webs and you think the whole world revolves around you and your money.",
@@ -60,9 +12,303 @@
   "year": 1946
  },
  {
+  "q": "You're not your job. You're not how much money you have in the bank.",
+  "who": "Tyler Durden",
+  "film": "Fight Club",
+  "year": 1999
+ },
+ {
+  "q": "Real diamonds! They must be worth their weight in gold!",
+  "who": "Sugar",
+  "film": "Some Like It Hot",
+  "year": 1959
+ },
+ {
+  "q": "Fortune and glory, kid. Fortune and glory.",
+  "who": "Indiana Jones",
+  "film": "Indiana Jones and the Temple of Doom",
+  "year": 1984
+ },
+ {
+  "q": "Your winnings, sir.",
+  "who": "Croupier",
+  "film": "Casablanca",
+  "year": 1942
+ },
+ {
   "q": "But in Vegas, for a girl like Ginger, love costs money.",
   "who": "Ace Rothstein",
   "film": "Casino",
   "year": 1995
+ },
+ {
+  "q": "Money's just paper if you don't spend it.",
+  "who": "Verna Jarrett",
+  "film": "White Heat",
+  "year": 1949
+ },
+ {
+  "q": "I had the most absurd nightmare. I was poor and no one liked me.",
+  "who": "Louis Winthorpe III",
+  "film": "Trading Places",
+  "year": 1983
+ },
+ {
+  "q": "All my life, I've been in love with its color, its brilliance, its divine heaviness.",
+  "who": "Auric Goldfinger",
+  "film": "Goldfinger",
+  "year": 1964
+ },
+ {
+  "q": "Follow the money.",
+  "who": "Deep Throat",
+  "film": "All the President's Men",
+  "year": 1976
+ },
+ {
+  "q": "Money never sleeps, pal.",
+  "who": "Gordon Gekko",
+  "film": "Wall Street",
+  "year": 1987
+ },
+ {
+  "q": "A million dollars isn't cool. You know what's cool? A billion dollars.",
+  "who": "Sean Parker",
+  "film": "The Social Network",
+  "year": 2010
+ },
+ {
+  "q": "Money won is twice as sweet as money earned.",
+  "who": "Fast Eddie Felson",
+  "film": "The Color of Money",
+  "year": 1986
+ },
+ {
+  "q": "There are three ways to make a living in this business: be first, be smarter, or cheat.",
+  "who": "John Tuld",
+  "film": "Margin Call",
+  "year": 2011
+ },
+ {
+  "q": "There's more to life than a little money, you know.",
+  "who": "Marge Gunderson",
+  "film": "Fargo",
+  "year": 1996
+ },
+ {
+  "q": "It's not about money. It's about sending a message.",
+  "who": "The Joker",
+  "film": "The Dark Knight",
+  "year": 2008
+ },
+ {
+  "q": "I expect to be well paid. I'm in it for the money.",
+  "who": "Han Solo",
+  "film": "Star Wars",
+  "year": 1977
+ },
+ {
+  "q": "Money isn't everything, Mortimer.",
+  "who": "Randolph Duke",
+  "film": "Trading Places",
+  "year": 1983
+ },
+ {
+  "q": "Lesson number one: Don't underestimate the other guy's greed.",
+  "who": "Frank Lopez",
+  "film": "Scarface",
+  "year": 1983
+ },
+ {
+  "q": "There's not a lot of money in revenge.",
+  "who": "Inigo Montoya",
+  "film": "The Princess Bride",
+  "year": 1987
+ },
+ {
+  "q": "The best way you hurt rich people is by turning them into poor people.",
+  "who": "Billy Ray Valentine",
+  "film": "Trading Places",
+  "year": 1983
+ },
+ {
+  "q": "I'm going to teach you to hate spending money.",
+  "who": "Rupert Horn",
+  "film": "Brewster's Millions",
+  "year": 1985
+ },
+ {
+  "q": "Show me the money.",
+  "who": "Rod Tidwell",
+  "film": "Jerry Maguire",
+  "year": 1996
+ },
+ {
+  "q": "Playing with my money is like playing with my emotions.",
+  "who": "Big Worm",
+  "film": "Friday",
+  "year": 1995
+ },
+ {
+  "q": "No dough, no show.",
+  "who": "Lucky Day",
+  "film": "Three Amigos!",
+  "year": 1986
+ },
+ {
+  "q": "There is no nobility in poverty.",
+  "who": "Jordan Belfort",
+  "film": "The Wolf of Wall Street",
+  "year": 2013
+ },
+ {
+  "q": "I did lose a million dollars last year. I expect to lose a million dollars this year.",
+  "who": "Charles Foster Kane",
+  "film": "Citizen Kane",
+  "year": 1941
+ },
+ {
+  "q": "Greed, for lack of a better word, is good.",
+  "who": "Gordon Gekko",
+  "film": "Wall Street",
+  "year": 1987
+ },
+ {
+  "q": "We rob banks.",
+  "who": "Clyde Barrow",
+  "film": "Bonnie and Clyde",
+  "year": 1967
+ },
+ {
+  "q": "I'm not greedy. I just want my half.",
+  "who": "Charlie Babbitt",
+  "film": "Rain Man",
+  "year": 1988
+ },
+ {
+  "q": "The main thing about money, Bud, is that it makes you do things you don't want to do.",
+  "who": "Lou Mannheim",
+  "film": "Wall Street",
+  "year": 1987
+ },
+ {
+  "q": "Merchandising, merchandising, where the real money from the movie is made.",
+  "who": "Yogurt",
+  "film": "Spaceballs",
+  "year": 1987
+ },
+ {
+  "q": "What I love more than money is other people's money.",
+  "who": "Lawrence Garfield",
+  "film": "Other People's Money",
+  "year": 1991
+ },
+ {
+  "q": "I'd marry you for your money in a minute.",
+  "who": "Holly Golightly",
+  "film": "Breakfast at Tiffany's",
+  "year": 1961
+ },
+ {
+  "q": "I wouldn't sell my bike for all the money in the world.",
+  "who": "Pee-wee Herman",
+  "film": "Pee-wee's Big Adventure",
+  "year": 1985
+ },
+ {
+  "q": "I want to earn enough money that I can get away from everyone.",
+  "who": "Daniel Plainview",
+  "film": "There Will Be Blood",
+  "year": 2007
+ },
+ {
+  "q": "In this country, you gotta make the money first.",
+  "who": "Tony Montana",
+  "film": "Scarface",
+  "year": 1983
+ },
+ {
+  "q": "Always be closing.",
+  "who": "Blake",
+  "film": "Glengarry Glen Ross",
+  "year": 1992
+ },
+ {
+  "q": "It's a zero sum game. Somebody wins, somebody loses.",
+  "who": "Gordon Gekko",
+  "film": "Wall Street",
+  "year": 1987
+ },
+ {
+  "q": "One million dollars!",
+  "who": "Dr. Evil",
+  "film": "Austin Powers: International Man of Mystery",
+  "year": 1997
+ },
+ {
+  "q": "I make more money than Calvin Coolidge!",
+  "who": "Lina Lamont",
+  "film": "Singin' in the Rain",
+  "year": 1952
+ },
+ {
+  "q": "To my big brother George, the richest man in town!",
+  "who": "Harry Bailey",
+  "film": "It's a Wonderful Life",
+  "year": 1946
+ },
+ {
+  "q": "You're so money and you don't even know it.",
+  "who": "Trent Walker",
+  "film": "Swingers",
+  "year": 1996
+ },
+ {
+  "q": "That's as good as money, sir. Those are I.O.U.s.",
+  "who": "Lloyd Christmas",
+  "film": "Dumb and Dumber",
+  "year": 1994
+ },
+ {
+  "q": "A kiss on the hand might feel very good, but a diamond tiara lasts forever.",
+  "who": "Lorelei Lee",
+  "film": "Gentlemen Prefer Blondes",
+  "year": 1953
+ },
+ {
+  "q": "I killed him for money and for a woman. I didn't get the money and I didn't get the woman.",
+  "who": "Walter Neff",
+  "film": "Double Indemnity",
+  "year": 1944
+ },
+ {
+  "q": "We believed your two hundred dollars.",
+  "who": "Sam Spade",
+  "film": "The Maltese Falcon",
+  "year": 1941
+ },
+ {
+  "q": "Whenever we needed money, we'd rob the airport. To us, it was better than Citibank.",
+  "who": "Henry Hill",
+  "film": "Goodfellas",
+  "year": 1990
+ },
+ {
+  "q": "Dyin' ain't much of a living, boy.",
+  "who": "Josey Wales",
+  "film": "The Outlaw Josey Wales",
+  "year": 1976
+ },
+ {
+  "q": "We're the only winners. The players don't stand a chance.",
+  "who": "Ace Rothstein",
+  "film": "Casino",
+  "year": 1995
+ },
+ {
+  "q": "A fool and his money are lucky enough to get together in the first place.",
+  "who": "Gordon Gekko",
+  "film": "Wall Street",
+  "year": 1987
  }
 ]
