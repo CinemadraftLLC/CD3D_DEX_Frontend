@@ -86,6 +86,7 @@ export default async function Home() {
         </ol>
         <p className="actions"><Out className="btn" href={LINKS.swap}>Swap BNB for CD3D on KyberSwap</Out></p>
         <p className="note">The pool is indie-cinema small, so a big order moves the price. Start small and read the price impact before you confirm. Selling costs 25% in total. KyberSwap is run by someone else, so its terms apply, and only spend what you can afford to lose.</p>
+        <p className="note">Plot twist to skip: nobody from CinemaDraft will ever ask for your recovery phrase, or ask you to &ldquo;migrate,&rdquo; &ldquo;register,&rdquo; or &ldquo;upgrade&rdquo; your CD3D for quantum safety. Anyone who does is a scammer, and not even a well-written one.</p>
       </section>
 
       <section id="marketplace" className="lobby">

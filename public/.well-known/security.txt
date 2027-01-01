@@ -1,0 +1,4 @@
+Contact: mailto:privacy@cd3d.app
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: en
+Canonical: https://cd3d.app/.well-known/security.txt

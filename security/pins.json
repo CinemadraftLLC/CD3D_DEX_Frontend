@@ -1,0 +1,27 @@
+{
+  "contract": "0x9108c36DC1DCbf08187D4f4D4579D72e6A35d979",
+  "auditSha384": "5fafdbd7cc23b8acfb21d761ceeb546eea0dfdd58a0f5e717ecdc6559b6f96f0d0521f74ef0f776c15e3e137e861da6c",
+  "nameservers": ["ns1.vercel-dns.com.", "ns2.vercel-dns.com."],
+  "caa": ["0 issue \"letsencrypt.org\"", "0 issue \"pki.goog\"", "0 issue \"sectigo.com\""],
+  "mx": ["5 gmr-smtp-in.l.google.com.", "10 alt1.gmr-smtp-in.l.google.com.", "20 alt2.gmr-smtp-in.l.google.com.", "30 alt3.gmr-smtp-in.l.google.com.", "40 alt4.gmr-smtp-in.l.google.com."],
+  "links": [
+    "https://cinemadraft.co/",
+    "https://www.cinemadraft.co/team/",
+    "https://bscscan.com/address/0x9108c36DC1DCbf08187D4f4D4579D72e6A35d979",
+    "https://kyberswap.com/swap/bnb/bnb-to-0x9108c36DC1DCbf08187D4f4D4579D72e6A35d979",
+    "https://drive.google.com/file/d/1Ro6mK4MzdSEdwGW05QQW3QPbRFoQwtrN/view",
+    "https://drive.google.com/file/d/1zQuIsSkAlhTKMYj60_V6h--4d2ZudwLN/view",
+    "https://drive.google.com/file/d/1z3mq1zySZ_Rf7C85w7ASckZP9PAngetp/view",
+    "https://drive.google.com/file/d/1zHteUdGWAKlQtnrdB3xIaqjeMLJp3HtL/view",
+    "https://drive.google.com/file/d/10L4Ol0eDHq3W4Vr-z86-JSwCyyyRfQjR/view",
+    "https://drive.google.com/file/d/1z4coQJFmRK1M8FM8g2BxsiOamCJ5Y6OD/view",
+    "https://drive.google.com/file/d/1zY0c6GRFffvprpVgf8MAqotC8M_fQGiW/view",
+    "https://cinemadraft.us14.list-manage.com/subscribe/post?u=fcd503faf1285a57eea370664&id=e3718094a2",
+    "https://t.me/CD3DToken",
+    "https://discord.gg/vRTe2s2sMj",
+    "https://x.com/CD3DApp",
+    "https://www.youtube.com/channel/UCVWe8ieGq3K_OWP_H7C-69w",
+    "https://cinemadraft.medium.com/",
+    "https://cinemadraft.myspreadshop.com/cd3d+transparency+white?idea=5f812172f937643293df2058"
+  ]
+}

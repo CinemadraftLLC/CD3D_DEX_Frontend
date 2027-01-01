@@ -1,0 +1,17 @@
+Every real bug we have had, and what keeps it from coming back
+===============================================================
+
+A bug is finished only when it is in here. Each one has:
+  Bug:    what went wrong, in plain words, and the commit that fixed it
+  Test:   the file, then the words of the test that fails if it returns
+  Look:   where else the same mistake could hide
+Holes that are still open never go in here, because this repository is public. They wait until the fix is live.
+
+
+Bug: The site said a sale added a 5% fee. The token takes 25% in total on a sale into ApeSwap. (c10ad0f)
+Test: test/site.test.mjs: the fee on a sale is stated as 25% in total
+Look: Every number about the token. Check it against the contract, never against an old page or whitepaper.
+
+Bug: Buy buttons pointed at an ApeSwap page that no longer worked. (c10ad0f)
+Test: test/site.test.mjs: no dead ApeSwap buy button comes back
+Look: Every link to a service we do not run. The nightly review checks the list in security/pins.json.
