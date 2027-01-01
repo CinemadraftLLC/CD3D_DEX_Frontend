@@ -39,7 +39,7 @@ export default function Layout({ children }) {
         <footer>
           <p className="fin">Fin. (Until the sequel.)</p>
           <p>&copy; CinemaDraft, LLC. All rights reserved. <a href="/privacy">Privacy</a></p>
-          <p><a href="https://www.ssllabs.com/ssltest/analyze.html?d=cd3d.app" target="_blank" rel="noopener noreferrer">See our encryption report card from Qualys SSL Labs</a>. Graded A and A+ on December 31, 2026. It rates the connection, not the token.</p>
+          <p><a href="https://www.ssllabs.com/ssltest/analyze.html?d=cd3d.app" target="_blank" rel="noopener noreferrer">See our encryption report card from Qualys SSL Labs</a>. We have it rechecked once a quarter, and again before a launch, after a hosting or domain change, and when a serious encryption flaw makes the news. Latest: A and A+ on December 31, 2026. It rates the connection, not the token.</p>
           <p>Nothing on this page is financial, legal, or tax advice, or a solicitation to invest. Trades happen on third-party exchanges we do not run.</p>
         </footer>
       </body>

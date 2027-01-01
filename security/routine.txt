@@ -30,9 +30,10 @@ Before you start
 4. The tests
    npm test, npm run build, and node --import ./test/hooks.mjs scripts/nightly.mjs. A broken rule counts like any finding.
 
-  Once a month, if a browser is available, open the Qualys SSL Labs report linked in the footer and run it again by hand
-  ("Clear cache"). If a grade or the date on the page no longer matches, that is a fix for Edwardo to approve. Do not use
-  their API: its terms bar commercial use without permission.
+  The Qualys SSL Labs report linked in the footer is run again by hand ("Clear cache") once a quarter (January, April,
+  July, October), before a go-live, after a domain or hosting change (including adding a firewall or CDN), and when a
+  serious TLS flaw makes the news. Update the grade and date in the footer to match, which Edwardo approves. Never claim a
+  grade or date that was not seen. Do not call their API: its terms bar commercial use without express permission.
 
 5. One part in depth, the next in this list, and then around again
     1. Links, the token address, and the buy path
